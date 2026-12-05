@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.4
+
+- Update GitHub Actions setup-node to v7.2.0 and setup-python to v7.1.0 for CI and release builds. Foundry gameplay is unchanged.
+
 ## 0.2.3
 
 - Preserve repeated save phases. Recover the anonymous card from the GM record with the original audience. Include the mobile recognition API and follow-up fixes.
